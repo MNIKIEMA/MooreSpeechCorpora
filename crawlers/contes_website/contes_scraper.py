@@ -13,6 +13,7 @@ from scrapy import Spider, Request
 
 
 class ConteScraper(Spider):
+    name = "contes"
     allowed_domains = ["media.ipsapps.org"]
     splitter = SentSplitter()
 
