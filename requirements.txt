@@ -1,4 +1,5 @@
 scrapy==2.13.1
+twisted==24.11.0
 icu-tokenizer==0.0.1
 sox==1.5.0
 librosa==0.11.0 
